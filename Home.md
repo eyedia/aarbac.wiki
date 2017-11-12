@@ -6,7 +6,7 @@ An Automated Role Based Access Control .NET framework which can automatically ap
 
 `select * from Author`
 
-automatically convert to…
+automatically may get converted to…
 
 `select AuthorId, Name, ZipCodeId from Author inner join Zipcode zc on zc.ZipCodeId = Author.ZipCodeId inner join City c on c.CityId = zc.CityId where c.Name = 'New York'`
 
