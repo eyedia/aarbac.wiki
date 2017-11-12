@@ -4,15 +4,20 @@ What is AARBAC?
 
 An Automated Role Based Access Control .NET framework which can automatically apply row & column level permissions on your SELECT,INSERT,UPDATE & DELETE Queries.For example, a read (or select) operation like this …
 
-`select * from Author`
-
+```sql
+select * from Author
+```
 automatically may get converted to…
 
-`select AuthorId, Name, ZipCodeId from Author inner join Zipcode zc on zc.ZipCodeId = Author.ZipCodeId inner join City c on c.CityId = zc.CityId where c.Name = 'New York'`
+```sql
+select AuthorId, Name, ZipCodeId from Author inner join Zipcode zc on zc.ZipCodeId = Author.ZipCodeId inner join City c on c.CityId = zc.CityId where c.Name = 'New York'
+```
 
 as user belongs to a role which allows him to see only 3 columns from author table and only allowed to see authors from New York city. And an update query like this…
 
-`update Author set Name = 'Eyedia', SSN = '999-99-9999' where AuthorId = 9999`
+```sql
+update Author set Name = 'Eyedia', SSN = '999-99-9999' where AuthorId = 9999
+```
 
 may hit exception like User ‘abc’ does have permission to update table ‘Author’ but does not have permission to update column ‘SSN’
 
