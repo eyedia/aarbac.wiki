@@ -1,6 +1,6 @@
 These are formatted test results of 'Books' application. You can execute these queries by executing samples which is included with nuget package.
 
-See csv format
+See [csv](https://github.com/eyedia/aarbac/blob/master/Eyedia.Aarbac.Command/Samples/Books/tests_result.csv) format
 
 ---
 
