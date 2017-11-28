@@ -1,5 +1,5 @@
 ### Getting started with real world
-Before you start with real world, I strongly suggest you to play with the [samples](https://github.com/eyedia/aarbac/wiki/Samples-Books-Overview) first.
+Before you start with a real world application, I strongly suggest you to play with the [samples](https://github.com/eyedia/aarbac/wiki/Samples-Books-Overview) first.
 
 1. Get [aarbac](https://www.nuget.org/packages/aarbac.NET/) from nuget.  
 2. As you may have guessed, you don't need .mdf, .ldf, test.csv, test.txt files. So feel free to delete those, or keep as is.
