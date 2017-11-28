@@ -1,4 +1,4 @@
-These are formatted test results of 'Books' application. You can test these queries by executing samples which is included with aarbac nuget package.
+These are formatted test results of 'Books' application. You can test these queries by executing samples which is included with aarbac [nuget](https://www.nuget.org/packages/aarbac.NET/)package.
 
 See [csv](https://github.com/eyedia/aarbac/blob/master/Eyedia.Aarbac.Command/Samples/Books/tests_result.csv) format
 
