@@ -18,4 +18,4 @@ Interesting?! Try this out then...
 new AarbacSamples().BookStoreTestBatch();
 Console.Read();
 ```
-This will parse all queries from *test.csv* and store parsed queries into *test_result.csv*. Study all the input queries and parsed queries to get feel of aarbac framework. The formatted result is kept [here](https://github.com/eyedia/aarbac/wiki/Samples-Queries).
+This will parse all queries from *test.csv* and store parsed queries into *test_result.csv*. Study all the input queries and parsed queries to get feel of aarbac framework. See the [test result](https://github.com/eyedia/aarbac/wiki/Samples-Queries).
