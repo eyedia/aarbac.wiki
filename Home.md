@@ -118,24 +118,6 @@ using (Rbac rbac = new Rbac("essie"))   //<-- you should pass the logged in user
         <Parameter Name="{CityNames}" Description="{CityNames} with comma separated country codes like this ('New York','Charlotte')" />      
       </Parameters>
     </Table>
-    <Table Id="1557580587" Name="Country" Create="False" Read="True" Update="False" Delete="False">
-      <Columns>
-        <Column Name="CountryId" Type="int" Create="False" Read="True" Update="False" />
-        <Column Name="Code" Type="varchar" Create="False" Read="True" Update="False" />
-        <Column Name="Latitude" Type="numeric" Create="False" Read="True" Update="False" />
-        <Column Name="Longitude" Type="numeric" Create="False" Read="True" Update="False" />
-        <Column Name="Name" Type="varchar" Create="False" Read="True" Update="False" />
-        <Column Name="la" Type="varchar" Create="False" Read="True" Update="False" />
-        <Column Name="lo" Type="varchar" Create="False" Read="True" Update="False" />
-      </Columns>
-      <Relations />
-      <Conditions>
-        <Condition />
-      </Conditions>
-      <Parameters>
-        <Parameter />
-      </Parameters>
-    </Table>
     ...
     ...
 </Tables>
