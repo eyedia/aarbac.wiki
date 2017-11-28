@@ -19,7 +19,7 @@ aarbac comes with REST APIs to perform various administrative operations to main
 4. engine - test various queries. A good place for your developers to test queries. Be careful this is not meant for production.
 
 ---
-### aarbac Windows Application (Test Bed)
+### aarbac Test Bed (Win Form Application)
 aarbac windows application can be used for testing; you can test single query or multiple queries. It also allows developers to modify the rule & entitlements xmls, not suitable for end users.  If you want to contribute, please visit [contributor](https://github.com/eyedia/aarbac/wiki/Contributors) page.
 
 ---
