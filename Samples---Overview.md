@@ -4,8 +4,11 @@
 3. The package will also contain:
     1. **books.mdf** - A sample "Books" application database with some valid data in it. Assume this as your own application and you want to provide row,column level permission along with user interface entitlements.  
 ![Books DB Model](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Framework/Graphics/Books_DB_Model.png)
-    2. **rbac.mdf** - The rbac database with 20 users and 3 roles of "Books" application preloaded.  
-         1. [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml) **Most of the samples are using this role as of now. See [test result.](https://github.com/eyedia/aarbac/wiki/Samples-Queries)**
+    2. **rbac.mdf** - The rbac database with 20 users and 3 roles of "Books" application preloaded.
+         1. [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml) **See [test result.](https://github.com/eyedia/aarbac/wiki/Samples-Queries)**. Role highlights:
+              1. Cannot see SSN of Author.
+              2. Can see records from 2 cities, the role expects 1 user parameter as '{CityNames} with comma separated city names, and user 'Lashawn' is configured with 'Charlotte' & 'New York' cities.
+
          1. [role_country_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_country_mgr.xml)  
          1. [role_state_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_state_mgr.xml)  
     3. **test.txt** - One sample query of "Books" application.
