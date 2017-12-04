@@ -2,8 +2,12 @@
 1. Create a console Application.
 2. Get [aarbac](https://www.nuget.org/packages/aarbac.NET/) from nuget.
 3. The package will also contain:
-    1. **books.mdf** - A sample "Books" application database with some valid data in it. Assume this as your own application and you want to provide row,column level permission along with user interface entitlements.
-    2. **rbac.mdf** - The rbac database with 20 users and 3 roles of "Books" application preloaded.
+    1. **books.mdf** - A sample "Books" application database with some valid data in it. Assume this as your own application and you want to provide row,column level permission along with user interface entitlements.  
+![Books DB Model](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Framework/Graphics/Books_DB_Model.png)
+    2. **rbac.mdf** - The rbac database with 20 users and 3 roles of "Books" application preloaded.  
+         1. [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml) **Most of the samples are using this role as of now. See [test result.](https://github.com/eyedia/aarbac/wiki/Samples-Queries)**
+         1. [role_country_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_country_mgr.xml)  
+         1. [role_state_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_state_mgr.xml)  
     3. **test.txt** - One sample query of "Books" application.
     4. **test.csv** - Few sample queries(select, insert, update, delete) of "Books" application.
     5. **AarbacSamples.cs** - Sample code, thanks to [nuget](www.nuget.org), which will automatically add the .cs file into your project. Just type:
