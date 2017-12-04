@@ -166,8 +166,6 @@ select
 ```
 ```diff
 - Incorrect syntax near select.Error:Incorrect syntax near select. at line nr:1 column:1 
-Incorrect syntax near '10'.
-
 ```
 ***
 
@@ -226,8 +224,6 @@ select * from
 ```
 ```diff
 - Unexpected end of file occurred.Error:Unexpected end of file occurred. at line nr:1 column:15 
-Incorrect syntax near 'from'.
-
 ```
 ***
 
@@ -251,8 +247,6 @@ where
 ```
 ```diff
 - Unexpected end of file occurred.Error:Unexpected end of file occurred. at line nr:1 column:25 
-Incorrect syntax near 'where'.
-
 ```
 ***
 
