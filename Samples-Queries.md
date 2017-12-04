@@ -3,13 +3,11 @@ These are formatted test results of 'Books' application. You can test these quer
 See [csv](https://github.com/eyedia/aarbac/blob/master/Eyedia.Aarbac.Command/Samples/Books/tests_result.csv) format
 
 ---
-1. Simple inner join
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+1. **Simple inner join**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 select a.AuthorId, a.Name as [AuthorName], a.ZipCodeId, c.Name as City from Author a
 inner join Zipcode zc on zc.ZipCodeId = a.ZipCodeId
@@ -28,13 +26,11 @@ WHERE c.Name
 ```
 ***
 
-2. simple non scalar
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+2. **simple non scalar**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 select * from book
 ```
@@ -46,13 +42,11 @@ select book.BookId,book.Title,book.Subject,book.Price,book.Isbn13,book.Isbn10,bo
 ```
 ***
 
-3. non scalar complex
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+3. **non scalar complex**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 select * from Author 
 where Author.ZipCodeId
@@ -83,13 +77,11 @@ WHERE ShortName
 ```
 ***
 
-4. 
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+4. ****  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 select zc.ZipCode, a.Name from ZipCode zc 
 inner join Author a on a.ZipCodeId = zc.ZipCodeId 
@@ -107,13 +99,11 @@ WHERE (zc.ZipCodeId = 12) AND (t8.Name
 ```
 ***
 
-5. aarbac recommends to use table or alias prefix, this query will parse good, but will throw error while executing ```Ambiguous column name 'ZipCodeId'```
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+5. **aarbac recommends to use table or alias prefix, this query will parse good, but will throw error while executing ```Ambiguous column name 'ZipCodeId'```**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 select * from Author 
 where ZipCodeId
@@ -148,13 +138,11 @@ WHERE ShortName
 ```
 ***
 
-6. incorrect query
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+6. **incorrect query**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 select
 ```
@@ -169,13 +157,11 @@ select
 ```
 ***
 
-7. incorrect query
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+7. **incorrect query**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 abc
 ```
@@ -184,13 +170,11 @@ abc
 ```
 ***
 
-8. incorrect query
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+8. **incorrect query**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 select * 
 ```
@@ -206,13 +190,11 @@ select *
 ```
 ***
 
-9. incorrect query
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+9. **incorrect query**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 select * from 
 ```
@@ -227,13 +209,11 @@ select * from
 ```
 ***
 
-10. incorrect query
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+10. **incorrect query**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 select * from book 
 where
@@ -250,13 +230,11 @@ where
 ```
 ***
 
-11. incorrect table
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+11. **incorrect table**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 select * from abc
 ```
@@ -265,13 +243,11 @@ select * from abc
 ```
 ***
 
-12. Simple Insert
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+12. **Simple Insert**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 insert into Author values ('','',1)
 ```
@@ -280,13 +256,11 @@ insert into Author values ('','',1)
 ```
 ***
 
-13. Simple insert with specific column names
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+13. **Simple insert with specific column names**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 insert into Author(Name,SSN,ZipCodeId) values ('','',1)
 ```
@@ -295,13 +269,11 @@ insert into Author(Name,SSN,ZipCodeId) values ('','',1)
 ```
 ***
 
-14. Simple update, Lashawn has permission to update Name
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+14. **Simple update, Lashawn has permission to update Name**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 update Author set Name='abc' 
 where AuthorId = 1
@@ -315,13 +287,11 @@ where AuthorId = 1
 ```
 ***
 
-15. Simple update, Lashawn does not have permission to update SSN
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+15. **Simple update, Lashawn does not have permission to update SSN**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 update Author set SSN='abc' 
 where AuthorId = 1
@@ -331,13 +301,11 @@ where AuthorId = 1
 ```
 ***
 
-16. Update with Join Clause
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+16. **Update with Join Clause**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 UPDATE a 
 SET a.Name = 'abc' 
@@ -361,13 +329,11 @@ WHERE zc.ZipCode = '00000'
 ```
 ***
 
-17. Select wildcard
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+17. **Select wildcard**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 select * from Author
 ```
@@ -383,13 +349,11 @@ WHERE t16.Name
 ```
 ***
 
-18. Select wildcard
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+18. **Select wildcard**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 select a.* from Author a
 ```
@@ -405,13 +369,11 @@ WHERE t20.Name
 ```
 ***
 
-19. Select wildcard
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+19. **Select wildcard**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 select * from Author a
 ```
@@ -427,13 +389,11 @@ WHERE t24.Name
 ```
 ***
 
-20. Select wildcard
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+20. **Select wildcard**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 select a.*, a.* from Author a
 ```
@@ -449,13 +409,11 @@ WHERE t28.Name
 ```
 ***
 
-21. Select wildcard
-```
-Rbac:books
-User:Lashawn
-Role:role_city_mgr
-Query:
-```
+21. **Select wildcard**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
 ```sql
 select a.*, a.* from Author a
 ```
@@ -468,6 +426,20 @@ inner join [ZipCode] [t31] on [t31].ZipCodeId = [a].ZipCodeId
 inner join [City] [t32] on [t32].CityId = [t31].CityId 
 WHERE t32.Name
  in ('New York','Charlotte')  
+```
+***
+
+22. **simple delete**  
+Rbac: books  
+User: Lashawn  
+Role: [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml)  
+Query:  
+```sql
+delete from author 
+where name = 'abc'
+```
+```diff
+- RBAC.PRS - User 'Lashawn' does not have permission to delete record from table 'Author'!
 ```
 ***
 
