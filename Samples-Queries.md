@@ -26,9 +26,6 @@ inner join City c on c.CityId = zc.CityId
 WHERE c.Name
  in ('New York','Charlotte')  
 ```
-```
-Record Count(s):10 record(s)
-```
 ***
 
 2. simple non scalar
@@ -46,9 +43,6 @@ Parsed Query:
 ```
 ```sql
 select book.BookId,book.Title,book.Subject,book.Price,book.Isbn13,book.Isbn10,book.PublisherId from book
-```
-```
-Record Count(s):10 record(s)
 ```
 ***
 
@@ -87,9 +81,6 @@ WHERE ShortName
  in ('NY'  , 'NC' ) ) ) )) AND (t5.Name
  in ('New York','Charlotte'))  
 ```
-```
-Record Count(s):10 record(s)
-```
 ***
 
 4. 
@@ -113,9 +104,6 @@ inner join Author a on a.ZipCodeId = zc.ZipCodeId
 inner join [City] [t8] on [t8].CityId = [zc].CityId 
 WHERE (zc.ZipCodeId = 12) AND (t8.Name
  in ('New York','Charlotte'))  
-```
-```
-Record Count(s):0 record(s)
 ```
 ***
 
@@ -154,9 +142,6 @@ WHERE ShortName
  in ('NY'  , 'NC' ) ) ) )) AND (t12.Name
  in ('New York','Charlotte'))  
 ```
-```
-Record Count(s):Errored
-```
 ```diff
 - Ambiguous column name 'ZipCodeId'.
 
@@ -178,9 +163,6 @@ Parsed Query:
 ```
 ```sql
 select
-```
-```
-Record Count(s):Errored
 ```
 ```diff
 - Incorrect syntax near select.Error:Incorrect syntax near select. at line nr:1 column:1 
@@ -220,9 +202,6 @@ Parsed Query:
 ```sql
 select * 
 ```
-```
-Record Count(s):Errored
-```
 ```diff
 - Must specify table to select from.
 
@@ -244,9 +223,6 @@ Parsed Query:
 ```
 ```sql
 select * from 
-```
-```
-Record Count(s):Errored
 ```
 ```diff
 - Unexpected end of file occurred.Error:Unexpected end of file occurred. at line nr:1 column:15 
@@ -272,9 +248,6 @@ Parsed Query:
 ```sql
 select * from book 
 where
-```
-```
-Record Count(s):Errored
 ```
 ```diff
 - Unexpected end of file occurred.Error:Unexpected end of file occurred. at line nr:1 column:25 
@@ -346,9 +319,6 @@ Parsed Query:
 update Author set Name='abc' 
 where AuthorId = 1
 ```
-```
-Record Count(s):Not Applicable
-```
 ***
 
 15. Simple update, Lashawn does not have permission to update SSN
@@ -395,9 +365,6 @@ INNER JOIN dbo.ZipCode AS zc
 
 WHERE zc.ZipCode = '00000' 
 ```
-```
-Record Count(s):Not Applicable
-```
 ***
 
 17. Select wildcard
@@ -419,9 +386,6 @@ inner join [ZipCode] [t15] on [t15].ZipCodeId = [Author].ZipCodeId
 inner join [City] [t16] on [t16].CityId = [t15].CityId 
 WHERE t16.Name
  in ('New York','Charlotte')  
-```
-```
-Record Count(s):10 record(s)
 ```
 ***
 
@@ -445,9 +409,6 @@ inner join [City] [t20] on [t20].CityId = [t19].CityId
 WHERE t20.Name
  in ('New York','Charlotte')  
 ```
-```
-Record Count(s):10 record(s)
-```
 ***
 
 19. Select wildcard
@@ -469,9 +430,6 @@ inner join [ZipCode] [t23] on [t23].ZipCodeId = [a].ZipCodeId
 inner join [City] [t24] on [t24].CityId = [t23].CityId 
 WHERE t24.Name
  in ('New York','Charlotte')  
-```
-```
-Record Count(s):10 record(s)
 ```
 ***
 
@@ -495,9 +453,6 @@ inner join [City] [t28] on [t28].CityId = [t27].CityId
 WHERE t28.Name
  in ('New York','Charlotte')  
 ```
-```
-Record Count(s):10 record(s)
-```
 ***
 
 21. Select wildcard
@@ -520,9 +475,5 @@ inner join [City] [t32] on [t32].CityId = [t31].CityId
 WHERE t32.Name
  in ('New York','Charlotte')  
 ```
-```
-Record Count(s):10 record(s)
-```
 ***
-
 
