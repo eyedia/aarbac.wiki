@@ -8,7 +8,10 @@
          1. [role_city_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_city_mgr.xml) **See [test result.](https://github.com/eyedia/aarbac/wiki/Samples-Queries)** Role highlights:
               1. Cannot see SSN of Author.
               2. Can see records from 2 cities, the role expects 1 user parameter as '{CityNames} with comma separated city names, and user 'Lashawn' is configured with 'Charlotte' & 'New York' cities.
-
+              3. Can update Name of Author table.
+              4. Cannot update SSN of Author.
+              5. Can insert into book.
+              6. Cannot delete anything.
          1. [role_country_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_country_mgr.xml)  
          1. [role_state_mgr](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Command/Samples/Books/role_state_mgr.xml)  
     3. **test.txt** - One sample query of "Books" application.
