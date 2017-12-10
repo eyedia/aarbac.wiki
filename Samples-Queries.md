@@ -649,12 +649,8 @@ Query:
 delete from author 
 where name = 'abc'
 ```
-```
-Parsed Query:
-```
-```sql
-delete from author 
-where name = 'abc'
+```diff
+- RBAC.PRS - User 'Lashawn' does not have permission to delete record from table 'Author'!
 ```
 ***
 
