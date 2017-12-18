@@ -1,3 +1,6 @@
+![Aarbac logo](https://raw.githubusercontent.com/eyedia/aarbac/master/Eyedia.Aarbac.Framework/Graphics/aarbac.gif)
+
+# How to Video
 [![How to Video](https://img.youtube.com/vi/2P0dkUmVnmU/0.jpg)](https://www.youtube.com/watch?v=2P0dkUmVnmU)
 
 # Background & Thoughts
