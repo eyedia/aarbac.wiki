@@ -1,4 +1,4 @@
-![Aarbac logo](https://github.com/eyedia/aarbac/blob/master/Eyedia.Aarbac.Framework/Graphics/aarbac.gif)
+[![How to Video](https://img.youtube.com/vi/2P0dkUmVnmU/0.jpg)](https://www.youtube.com/watch?v=2P0dkUmVnmU)
 
 # Background & Thoughts
 Technology solution is vast these days, and there is always at least one solution for every technical problem. A typical application has following layers:
