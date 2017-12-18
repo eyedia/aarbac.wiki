@@ -8,4 +8,4 @@ Feel free to contact if you want to contribute on any of these:
 
 Other Credits:
 * <div>Icons made by <a href="http://www.freepik.com" title="Freepik">Freepik</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a> is licensed by <a href="http://creativecommons.org/licenses/by/3.0/" title="Creative Commons BY 3.0" target="_blank">CC 3.0 BY</a></div>
-* A where clause manipulation handled through [SQL String parser](https://www.codeproject.com/Articles/32524/SQL-Parser) written by Sergey Gorbenko
+* Where clause manipulation handled through [SQL String parser](https://www.codeproject.com/Articles/32524/SQL-Parser) written by Sergey Gorbenko
